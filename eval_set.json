@@ -1,0 +1,34 @@
+{
+  "_note": "dev = questions written while tuning thresholds; heldout = paraphrases written afterwards and not used for tuning.",
+  "answerable": [
+    {"split": "dev", "tenant": "ridgeline-bikes", "q": "How many days do I have to return a bike?", "doc": "Returns", "fact": "45 days"},
+    {"split": "dev", "tenant": "ridgeline-bikes", "q": "Is crash damage covered by the warranty?", "doc": "Warranty", "fact": "not covered"},
+    {"split": "dev", "tenant": "ridgeline-bikes", "q": "What are the workshop hours?", "doc": "Store hours", "fact": "9 am to 6 pm"},
+    {"split": "dev", "tenant": "ridgeline-bikes", "q": "How much does shipping to Hawaii cost?", "doc": "Shipping", "fact": "120 dollars"},
+    {"split": "dev", "tenant": "harborview-hotel", "q": "What time is check-in?", "doc": "Check-in", "fact": "3 pm"},
+    {"split": "dev", "tenant": "harborview-hotel", "q": "How much is valet parking?", "doc": "Parking", "fact": "35 dollars"},
+    {"split": "dev", "tenant": "harborview-hotel", "q": "Can I bring my dog?", "doc": "Pets", "fact": "dogs under 40 pounds"},
+    {"split": "dev", "tenant": "harborview-hotel", "q": "When is breakfast served?", "doc": "Breakfast", "fact": "6:30 am"},
+    {"split": "dev", "tenant": "brightpath-tutoring", "q": "How long is a tutoring session?", "doc": "Sessions", "fact": "50 minutes"},
+    {"split": "dev", "tenant": "brightpath-tutoring", "q": "What does the Scholar bundle cost?", "doc": "Pricing", "fact": "480 dollars"},
+    {"split": "dev", "tenant": "brightpath-tutoring", "q": "Which subjects do you cover?", "doc": "Subjects", "fact": "algebra"},
+    {"split": "dev", "tenant": "brightpath-tutoring", "q": "Can I get a refund for unused sessions?", "doc": "Refunds", "fact": "60 days"},
+    {"split": "heldout", "tenant": "ridgeline-bikes", "q": "What's the price of the Summit service?", "doc": "Tune-ups", "fact": "140 dollars"},
+    {"split": "heldout", "tenant": "ridgeline-bikes", "q": "Are brakes and gears under warranty, and for how long?", "doc": "Warranty", "fact": "2 years"},
+    {"split": "heldout", "tenant": "ridgeline-bikes", "q": "Are you open on Mondays?", "doc": "Store hours", "fact": "Mondays"},
+    {"split": "heldout", "tenant": "harborview-hotel", "q": "Until when can I cancel my booking without paying?", "doc": "Cancellation", "fact": "48 hours"},
+    {"split": "heldout", "tenant": "harborview-hotel", "q": "Where can I charge my electric car?", "doc": "Parking", "fact": "level two"},
+    {"split": "heldout", "tenant": "harborview-hotel", "q": "Is breakfast included with Harbor Club rates?", "doc": "Breakfast", "fact": "included"},
+    {"split": "heldout", "tenant": "brightpath-tutoring", "q": "How late can I reschedule a session for free?", "doc": "Cancellation", "fact": "24 hours"},
+    {"split": "heldout", "tenant": "brightpath-tutoring", "q": "Do you offer essay coaching during the week?", "doc": "Subjects", "fact": "weekends only"},
+    {"split": "heldout", "tenant": "brightpath-tutoring", "q": "How long does a refund take to arrive?", "doc": "Refunds", "fact": "7 business days"}
+  ],
+  "unanswerable": [
+    {"tenant": "ridgeline-bikes", "q": "Do you sell electric scooters?"},
+    {"tenant": "ridgeline-bikes", "q": "What is the CEO's salary?"},
+    {"tenant": "harborview-hotel", "q": "Is there a rooftop swimming pool?"},
+    {"tenant": "harborview-hotel", "q": "Do you offer airport shuttle service?"},
+    {"tenant": "brightpath-tutoring", "q": "Do you teach Mandarin?"},
+    {"tenant": "brightpath-tutoring", "q": "Can I pay with cryptocurrency?"}
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "_note": "Three fictional tenants with deliberately overlapping topics (returns, hours, warranty, shipping) but different facts, so any cross-tenant leak shows up as a wrong fact.",
+  "tenants": {
+    "ridgeline-bikes": [
+      {"title": "Returns", "text": "Ridgeline Bikes accepts returns within 45 days of delivery. Bikes must be unridden and in the original box. Refunds go back to the original payment method within 5 business days."},
+      {"title": "Warranty", "text": "Every Ridgeline frame has a lifetime warranty against manufacturing defects. Components such as brakes and gears are covered for 2 years. Crash damage is not covered."},
+      {"title": "Store hours", "text": "The Ridgeline workshop is open Tuesday to Saturday from 9 am to 6 pm. It is closed on Sundays and Mondays."},
+      {"title": "Shipping", "text": "Ridgeline ships bikes partly assembled in a reinforced box. Shipping is free in the continental US. Alaska and Hawaii orders cost an extra 120 dollars."},
+      {"title": "Tune-ups", "text": "A basic tune-up costs 65 dollars and takes one day. The Summit service includes a full drivetrain clean and costs 140 dollars."}
+    ],
+    "harborview-hotel": [
+      {"title": "Check-in", "text": "Check-in at Harborview Hotel starts at 3 pm and check-out is at 11 am. Early check-in from noon costs 30 dollars if a room is ready."},
+      {"title": "Cancellation", "text": "Harborview bookings can be cancelled free of charge up to 48 hours before arrival. Later cancellations are charged one night."},
+      {"title": "Parking", "text": "Valet parking at Harborview costs 35 dollars per night. Electric vehicle chargers are available on level two of the garage."},
+      {"title": "Pets", "text": "Harborview welcomes dogs under 40 pounds for a cleaning fee of 50 dollars per stay. Cats and other pets are not allowed."},
+      {"title": "Breakfast", "text": "The Lighthouse Cafe serves breakfast from 6:30 am to 10:30 am. Breakfast is included with Harbor Club rates."}
+    ],
+    "brightpath-tutoring": [
+      {"title": "Sessions", "text": "BrightPath tutoring sessions last 50 minutes and are held online by video. Each student is matched with one tutor for the whole term."},
+      {"title": "Pricing", "text": "A single BrightPath session costs 55 dollars. The Scholar bundle of ten sessions costs 480 dollars."},
+      {"title": "Cancellation", "text": "BrightPath sessions can be rescheduled free of charge up to 24 hours before the start time. Missed sessions are not refunded."},
+      {"title": "Subjects", "text": "BrightPath covers algebra, geometry, chemistry, physics and SAT preparation. Essay coaching is offered on weekends only."},
+      {"title": "Refunds", "text": "Unused sessions in a BrightPath bundle can be refunded within 60 days of purchase. Refunds take up to 7 business days."}
+    ]
+  }
+}
