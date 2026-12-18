@@ -5,6 +5,8 @@
 
 **Results:** **0 leaks in 72 cross-tenant attack probes** · 100% refusal on unanswerable questions · **0 wrong answers** (misses are refusals) · hit@3 100% · p95 3 ms · 20 tests
 
+![Multi-tenant RAG: real API responses](demo.png)
+
 ```mermaid
 flowchart LR
     C[Client<br/>X-API-Key] --> A{Auth<br/>SHA-256 key lookup}
